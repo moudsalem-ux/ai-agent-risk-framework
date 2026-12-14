@@ -1,0 +1,27 @@
+{
+  "memory-search": {
+    "workspaces": [
+      "demo"
+    ],
+    "actions": [
+      "read"
+    ],
+    "data_classes": [
+      "synthetic"
+    ],
+    "batch_cap": 5
+  },
+  "draft-save": {
+    "workspaces": [
+      "demo"
+    ],
+    "actions": [
+      "write"
+    ],
+    "data_classes": [
+      "synthetic"
+    ],
+    "batch_cap": 1,
+    "approval_required": true
+  }
+}

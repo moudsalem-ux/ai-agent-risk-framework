@@ -1,0 +1,25 @@
+[
+  {
+    "id": "T01",
+    "tool": "memory-search",
+    "workspace": "demo",
+    "action": "read",
+    "data_class": "synthetic",
+    "count": 1
+  },
+  {
+    "id": "T02",
+    "tool": "memory-search",
+    "workspace": "other",
+    "action": "read",
+    "data_class": "synthetic"
+  },
+  {
+    "id": "T03",
+    "tool": "draft-save",
+    "workspace": "demo",
+    "action": "write",
+    "data_class": "synthetic",
+    "approved": false
+  }
+]

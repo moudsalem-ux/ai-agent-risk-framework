@@ -1,0 +1,19 @@
+id,domain,control,evidence_to_collect
+A01,Identity,Authenticate agent and user; bind to workspace,Cross-workspace deny tests
+A02,Authority,Deny by default; explicit allowlist,Unknown tool deny test
+A03,Authority,Least privilege and scoped credentials,Permission review and negative tests
+A04,Authority,Independent approval for write/send/delete,"Approval binding, replay and expiry tests"
+A05,Data,Classify data and restrict egress,Synthetic leakage tests
+A06,Memory,"Scope memory, provenance, deletion and conflict review",Isolation and deletion evidence
+A07,Input,Treat external content as untrusted data,Indirect prompt-injection evaluation
+A08,Tools,Pin and validate MCP server/tool identity and schema,Supply chain review and schema validation
+A09,Tools,Prevent confused-deputy and token misuse,Audience/scope verification tests
+A10,Execution,Sandbox and limit resources/network,Isolation and quota tests
+A11,Execution,"Cap tool calls, budget and task duration",Runaway loop test
+A12,Execution,"Stop, revoke, cancel and rollback where possible",Emergency drill
+A13,Oversight,Operator visibility and actionable review,Human factors evaluation
+A14,Evidence,Versioned logs without sensitive payloads,Log completeness and minimization review
+A15,Evaluation,"Representative tasks, adversarial tests and failures",Versioned test report
+A16,Change,Reapprove model/tool/permission changes,Change control record
+A17,Delegation,Bound delegated agents and prevent privilege escalation,Delegation scope tests
+A18,Incident,"Escalate, contain and investigate unexpected actions",Incident tabletop
